@@ -14,6 +14,7 @@ PAGES = [
     ("💰", "Budget Planner"),
     ("🗺️", "Trip Map"),
     ("💬", "AI Travel Assistant"),
+    ("👥", "Find My Group"),
     ("❤️", "Saved Trips"),
     ("📋", "Travel Checklist"),
     ("ℹ️", "About"),
@@ -31,7 +32,12 @@ html, body, [class*="css"] {
 }
 
 /* ── Hide default Streamlit chrome ───────────────────── */
-#MainMenu, footer, header { visibility: hidden; }
+#MainMenu, footer { visibility: hidden; }
+/* keep the header (it holds the button that re-opens the sidebar) but make it invisible */
+header[data-testid="stHeader"] { background: transparent; }
+[data-testid="stToolbar"], [data-testid="stDecoration"] { visibility: hidden; }
+[data-testid="stSidebarCollapsedControl"], [data-testid="collapsedControl"],
+[data-testid="stExpandSidebarButton"] { visibility: visible !important; display: flex !important; }
 .stDeployButton { display: none; }
 
 /* ── App background ──────────────────────────────────── */
