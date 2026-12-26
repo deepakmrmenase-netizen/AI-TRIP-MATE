@@ -14,7 +14,6 @@ PAGES = [
     ("💰", "Budget Planner"),
     ("🗺️", "Trip Map"),
     ("💬", "AI Travel Assistant"),
-    ("👥", "Find My Group"),
     ("❤️", "Saved Trips"),
     ("📋", "Travel Checklist"),
     ("ℹ️", "About"),
